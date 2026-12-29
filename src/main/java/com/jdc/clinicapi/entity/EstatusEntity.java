@@ -1,0 +1,18 @@
+package com.jdc.clinicapi.entity;
+
+import jakarta.persistence.*;
+import lombok.*;
+
+@Entity
+@Table(name = "estatus")
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+public class EstatusEntity {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    private Long idestatus;
+
+    private String nombreEstatus;
+}
